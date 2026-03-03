@@ -7,6 +7,7 @@ import CreateTeam from "./pages/CreateTeam"
 import CreateMatch from "./pages/CreateMatch"
 import LiveMatch from "./pages/LiveMatch"
 import "./App.css"
+import Register from "./pages/Register"
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register/>}/>
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/create-team" element={<CreateTeam />} />
           <Route path="/create-match" element={<CreateMatch />} />
